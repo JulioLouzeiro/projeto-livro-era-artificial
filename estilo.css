@@ -4,6 +4,11 @@
   box-sizing: border-box;
 }
 
+html,
+body {
+  background-color: #0d0d0d;
+}
+
 div {
   padding: 80px 60px;
   background-color: #0d0d0d;
@@ -54,6 +59,8 @@ p {
 
 img {
   width: 260px;
+  max-width: 100%;
+  height: auto;
   border-radius: 6px;
   margin: 0 0 48px 0;
 }
@@ -80,4 +87,28 @@ a:hover {
 span {
   color: #ffffff;
   font-weight: bold;
+}
+
+@media (max-width: 600px) {
+  div {
+    padding: 56px 24px;
+  }
+
+  h1 {
+    font-size: 40px;
+    letter-spacing: -1.5px;
+  }
+
+  h2 {
+    font-size: 17px;
+  }
+
+  h3 {
+    font-size: 16px;
+    letter-spacing: 2px;
+  }
+
+  p {
+    font-size: 16px;
+  }
 }
