@@ -4,11 +4,13 @@ Página de divulgação do livro de ficção científica **"A Era Artificial - O
 
 ## 🚀 Tecnologias Utilizadas
 
-* **HTML5:** Estruturação semântica das seções (Apresentação, Sinopse, Autor e Chamada para Ação).
-* **CSS3:** Estilização em tema escuro (*Dark Mode*), tipografia combinando fontes serifadas e sem serifa, espaçamentos (Box Model) e botões estilizados.
+* **HTML5:** Estruturação das seções (Apresentação, Sinopse, Autor e Chamada para Ação) com metadados de SEO e boas práticas de segurança em links externos (`rel="noopener noreferrer"`).
+* **CSS3:** Estilização em tema escuro (*Dark Mode*), reset com `box-sizing: border-box`, tipografia combinando fontes serifadas e sem serifa, seletores combinadores (`div + div`) e botões com transição suave no `:hover`.
 
 ## 🎨 Destaques do Projeto
 
-* Paleta de cores em alto contraste (`#0d0d0d` e `#e8c840`) para reforçar a temática futurista e distópica.
-* Uso de seletores CSS básicos e hierarquia tipográfica clara.
-* Estrutura organizada em blocos visuais distintos.
+* Paleta de cores em alto contraste (`#0d0d0d`, `#ffffff`, `#999999` e `#e8c840`) para reforçar a temática futurista e melhorar a legibilidade.
+* Hierarquia tipográfica clara combinando `Tahoma` (títulos e botões) com `Georgia` (corpo de texto e subtítulo).
+* Blocos visuais separados de forma limpa com o seletor `div + div`, sem borda extra no topo da página.
+* Parágrafos adaptáveis a diferentes tamanhos de tela utilizando `max-width`.
+* Botões de compra estilizados com `display: inline-block` e efeito de destaque ao passar o mouse (`:hover`).
